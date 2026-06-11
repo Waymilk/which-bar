@@ -1,0 +1,118 @@
+{
+  "pages": [
+    {
+      "path": "pages/ranking/index",
+      "style": {
+        "navigationBarTitleText": "酒吧榜",
+        "navigationBarBackgroundColor": "#111111",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/bar-detail/index",
+      "style": {
+        "navigationBarTitleText": "酒吧详情",
+        "navigationBarBackgroundColor": "#111111",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/mbti/index",
+      "style": {
+        "navigationBarTitleText": "酒吧 MBTI",
+        "navigationBarBackgroundColor": "#111111",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/mbti-result/index",
+      "style": {
+        "navigationBarTitleText": "测试结果",
+        "navigationBarBackgroundColor": "#111111",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/games/index",
+      "style": {
+        "navigationBarTitleText": "酒局游戏",
+        "navigationBarBackgroundColor": "#111111",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/truth-card/index",
+      "style": {
+        "navigationBarTitleText": "真心话卡牌",
+        "navigationBarBackgroundColor": "#111111",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/event-detail/event-detail",
+      "style": {
+        "navigationBarTitleText": "本周酒局",
+        "navigationBarBackgroundColor": "#111111",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/admin/index",
+      "style": {
+        "navigationBarTitleText": "管理后台",
+        "navigationBarBackgroundColor": "#111111",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "本周六喝酒热度榜",
+        "navigationBarBackgroundColor": "#111111",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/bar-detail/bar-detail",
+      "style": {
+        "navigationBarTitleText": "酒吧详情",
+        "navigationBarBackgroundColor": "#111111",
+        "navigationBarTextStyle": "white"
+      }
+    },
+    {
+      "path": "pages/admin/admin",
+      "style": {
+        "navigationBarTitleText": "管理酒吧",
+        "navigationBarBackgroundColor": "#111111",
+        "navigationBarTextStyle": "white"
+      }
+    }
+  ],
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#FFD166",
+    "backgroundColor": "#111111",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/ranking/index",
+        "text": "酒吧榜"
+      },
+      {
+        "pagePath": "pages/mbti/index",
+        "text": "MBTI"
+      },
+      {
+        "pagePath": "pages/games/index",
+        "text": "游戏"
+      }
+    ]
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "深圳酒局地图",
+    "navigationBarBackgroundColor": "#111111",
+    "backgroundColor": "#08080b"
+  }
+}

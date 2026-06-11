@@ -1,0 +1,42 @@
+{
+  "bsonType": "object",
+  "required": ["barId", "openid", "actionType"],
+  "permission": {
+    "read": true,
+    "create": true,
+    "update": true,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "操作 ID"
+    },
+    "barId": {
+      "bsonType": "string",
+      "description": "酒吧 ID"
+    },
+    "openid": {
+      "bsonType": "string",
+      "description": "微信 openid"
+    },
+    "actionType": {
+      "bsonType": "string",
+      "enum": ["like", "dislike", "checkin", "want"],
+      "description": "操作类型"
+    },
+    "actionKey": {
+      "bsonType": "string",
+      "description": "去重键"
+    },
+    "status": {
+      "bsonType": "string",
+      "description": "active/cancelled"
+    },
+    "createdAt": {
+      "bsonType": "number"
+    },
+    "updatedAt": {
+      "bsonType": "number"
+    }
+  }
+}

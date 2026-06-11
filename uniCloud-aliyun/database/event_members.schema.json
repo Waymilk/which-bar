@@ -1,0 +1,39 @@
+{
+  "bsonType": "object",
+  "required": ["eventId", "barId", "openid"],
+  "permission": {
+    "read": true,
+    "create": true,
+    "update": true,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "成员 ID"
+    },
+    "eventId": {
+      "bsonType": "string"
+    },
+    "barId": {
+      "bsonType": "string"
+    },
+    "openid": {
+      "bsonType": "string"
+    },
+    "nickname": {
+      "bsonType": "string"
+    },
+    "gender": {
+      "bsonType": "string"
+    },
+    "anonymous": {
+      "bsonType": "bool"
+    },
+    "status": {
+      "bsonType": "string"
+    },
+    "createdAt": {
+      "bsonType": "number"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "bsonType": "object",
+  "required": ["barId", "date"],
+  "permission": {
+    "read": true,
+    "create": true,
+    "update": true,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "酒局 ID"
+    },
+    "barId": {
+      "bsonType": "string"
+    },
+    "date": {
+      "bsonType": "string"
+    },
+    "title": {
+      "bsonType": "string"
+    },
+    "status": {
+      "bsonType": "string"
+    },
+    "joinThreshold": {
+      "bsonType": "number"
+    },
+    "joinedCount": {
+      "bsonType": "number"
+    },
+    "groupQrImage": {
+      "bsonType": "string"
+    },
+    "hostWechat": {
+      "bsonType": "string"
+    },
+    "createdAt": {
+      "bsonType": "number"
+    },
+    "updatedAt": {
+      "bsonType": "number"
+    }
+  }
+}

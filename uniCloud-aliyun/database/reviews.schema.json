@@ -1,0 +1,34 @@
+{
+  "bsonType": "object",
+  "required": ["barId", "comment"],
+  "permission": {
+    "read": true,
+    "create": true,
+    "update": true,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "评论 ID"
+    },
+    "barId": {
+      "bsonType": "string",
+      "description": "酒吧 ID"
+    },
+    "nickname": {
+      "bsonType": "string"
+    },
+    "rating": {
+      "bsonType": "number"
+    },
+    "tags": {
+      "bsonType": "array"
+    },
+    "comment": {
+      "bsonType": "string"
+    },
+    "createdAt": {
+      "bsonType": "number"
+    }
+  }
+}

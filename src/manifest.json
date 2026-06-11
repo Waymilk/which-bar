@@ -1,0 +1,22 @@
+{
+    "name" : "深圳周六酒局",
+    "appid" : "__UNI__WHICHBAR",
+    "description" : "可以丢进微信群里的酒吧推荐和周六酒局报名工具",
+    "versionName" : "0.1.0",
+    "versionCode" : "100",
+    "vueVersion" : "3",
+    "transformPx" : false,
+    "mp-weixin" : {
+        "appid" : "wx85fc461ec94f14c0",
+        "setting" : {
+            "urlCheck" : false,
+            "es6" : true,
+            "postcss" : true,
+            "minified" : true
+        },
+        "usingComponents" : true
+    },
+    "uniCloud" : {
+        "provider" : "aliyun"
+    }
+}

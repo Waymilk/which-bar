@@ -1,0 +1,85 @@
+{
+  "bsonType": "object",
+  "required": ["name"],
+  "permission": {
+    "read": true,
+    "create": true,
+    "update": true,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "酒吧 ID"
+    },
+    "name": {
+      "bsonType": "string",
+      "description": "酒吧名"
+    },
+    "area": {
+      "bsonType": "string",
+      "description": "区域"
+    },
+    "address": {
+      "bsonType": "string",
+      "description": "地址"
+    },
+    "avgPrice": {
+      "bsonType": "number",
+      "description": "人均价格"
+    },
+    "score": {
+      "bsonType": "number",
+      "description": "评分"
+    },
+    "coverImage": {
+      "bsonType": "string",
+      "description": "封面图 URL"
+    },
+    "musicType": {
+      "bsonType": "string",
+      "description": "音乐类型"
+    },
+    "tags": {
+      "bsonType": "array",
+      "description": "标签"
+    },
+    "warnings": {
+      "bsonType": "array",
+      "description": "避雷点"
+    },
+    "description": {
+      "bsonType": "string",
+      "description": "描述"
+    },
+    "likeCount": {
+      "bsonType": "number",
+      "description": "点赞数"
+    },
+    "dislikeCount": {
+      "bsonType": "number",
+      "description": "倒赞数"
+    },
+    "checkinCount": {
+      "bsonType": "number",
+      "description": "打卡数"
+    },
+    "wantCount": {
+      "bsonType": "number",
+      "description": "想去数"
+    },
+    "groupQrImage": {
+      "bsonType": "string",
+      "description": "群二维码图片 URL"
+    },
+    "hostWechat": {
+      "bsonType": "string",
+      "description": "群主微信号"
+    },
+    "createdAt": {
+      "bsonType": "number"
+    },
+    "updatedAt": {
+      "bsonType": "number"
+    }
+  }
+}

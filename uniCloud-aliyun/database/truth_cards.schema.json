@@ -1,0 +1,30 @@
+{
+  "bsonType": "object",
+  "required": ["category", "content"],
+  "permission": {
+    "read": true,
+    "create": true,
+    "update": true,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "卡牌 ID"
+    },
+    "category": {
+      "bsonType": "string",
+      "description": "分类"
+    },
+    "content": {
+      "bsonType": "string",
+      "description": "卡牌内容"
+    },
+    "level": {
+      "bsonType": "string",
+      "description": "normal/spicy"
+    },
+    "createdAt": {
+      "bsonType": "number"
+    }
+  }
+}

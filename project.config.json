@@ -1,0 +1,16 @@
+{
+  "description": "uni-app 项目配置文件。微信开发者工具请优先导入 dist/build/mp-weixin。",
+  "appid": "wx85fc461ec94f14c0",
+  "projectname": "深圳周六酒局",
+  "compileType": "miniprogram",
+  "miniprogramRoot": "dist/build/mp-weixin/",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "postcss": true,
+    "minified": true,
+    "newFeature": true,
+    "bigPackageSizeSupport": true
+  },
+  "condition": {}
+}
